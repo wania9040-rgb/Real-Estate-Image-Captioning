@@ -1,0 +1,21 @@
+{
+  "n_images_total": 150,
+  "n_train": 120,
+  "n_val": 15,
+  "n_test": 15,
+  "vocab_size": 151,
+  "max_caption_len": 24,
+  "feature_dim": 1280,
+  "using_pretrained_imagenet_weights": false,
+  "epochs_run": 14,
+  "final_train_loss": 0.5791863799095154,
+  "final_val_loss": 0.8226526975631714,
+  "avg_bleu": 0.28787544949833743,
+  "corpus_bleu": 0.35869481418830035,
+  "avg_rouge_l": 0.5649265045472477,
+  "generation_diversity_unique_train": 2,
+  "generation_diversity_train_sample_size": 15,
+  "generation_diversity_unique_test": 2,
+  "generation_diversity_test_sample_size": 15,
+  "generation_collapsed": true
+}

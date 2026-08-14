@@ -1,0 +1,151 @@
+image_id,image_path,property_type,location,bedrooms,bathrooms,area,caption
+prop_0000,data/images/prop_0000.png,Villa,Sunset Hills,2,1,2747,A 2-bedrooms villa with a swimming pool. It has 1 bathroom and covers 2747 sqft.
+prop_0001,data/images/prop_0001.png,Bungalow,Oakwood Terrace,4,3,2722,A 4-bedrooms bungalow with large windows. It has 3 bathrooms and covers 2722 sqft.
+prop_0002,data/images/prop_0002.png,Townhouse,Oakwood Terrace,4,4,2487,"A 4-bedrooms townhouse with a garage, a garden and large windows. It has 4 bathrooms and covers 2487 sqft."
+prop_0003,data/images/prop_0003.png,Apartment,Oakwood Terrace,3,2,604,A 3-bedrooms apartment with a modern kitchen. It has 2 bathrooms and covers 604 sqft.
+prop_0004,data/images/prop_0004.png,Studio,Sunset Hills,1,1,335,A 1-bedroom studio apartment with a balcony and a modern kitchen. It has 1 bathroom and covers 335 sqft.
+prop_0005,data/images/prop_0005.png,Villa,Maple Grove,4,4,2195,A 4-bedrooms villa with a garden. It has 4 bathrooms and covers 2195 sqft.
+prop_0006,data/images/prop_0006.png,Bungalow,Green Meadows,2,2,3011,"A 2-bedrooms bungalow with a garage, a garden and large windows. It has 2 bathrooms and covers 3011 sqft."
+prop_0007,data/images/prop_0007.png,Townhouse,Harborview,3,2,2328,A 3-bedrooms townhouse with a garden. It has 2 bathrooms and covers 2328 sqft.
+prop_0008,data/images/prop_0008.png,Apartment,Sunset Hills,2,1,1202,A 2-bedrooms apartment with a balcony and large windows. It has 1 bathroom and covers 1202 sqft.
+prop_0009,data/images/prop_0009.png,Studio,Lakeside Heights,1,1,505,A 1-bedroom studio apartment with a balcony and large windows. It has 1 bathroom and covers 505 sqft.
+prop_0010,data/images/prop_0010.png,Villa,Riverside Park,4,4,2529,A 4-bedrooms villa with a garden. It has 4 bathrooms and covers 2529 sqft.
+prop_0011,data/images/prop_0011.png,Bungalow,Riverside Park,2,2,1429,A 2-bedrooms bungalow with large windows. It has 2 bathrooms and covers 1429 sqft.
+prop_0012,data/images/prop_0012.png,Townhouse,Maple Grove,3,3,2307,"A 3-bedrooms townhouse with a garage, a garden and large windows. It has 3 bathrooms and covers 2307 sqft."
+prop_0013,data/images/prop_0013.png,Apartment,Sunset Hills,3,3,732,A 3-bedrooms apartment with a balcony and a modern kitchen. It has 3 bathrooms and covers 732 sqft.
+prop_0014,data/images/prop_0014.png,Studio,Harborview,1,1,516,A 1-bedroom studio apartment. It has 1 bathroom and covers 516 sqft.
+prop_0015,data/images/prop_0015.png,Villa,Sunset Hills,2,1,3192,"A 2-bedrooms villa with a swimming pool, a garage and a garden. It has 1 bathroom and covers 3192 sqft."
+prop_0016,data/images/prop_0016.png,Bungalow,Riverside Park,3,2,2743,A 3-bedrooms bungalow with a swimming pool and large windows. It has 2 bathrooms and covers 2743 sqft.
+prop_0017,data/images/prop_0017.png,Townhouse,Lakeside Heights,3,3,2191,A 3-bedrooms townhouse with a garden and large windows. It has 3 bathrooms and covers 2191 sqft.
+prop_0018,data/images/prop_0018.png,Apartment,Downtown Central,2,2,1365,A 2-bedrooms apartment. It has 2 bathrooms and covers 1365 sqft.
+prop_0019,data/images/prop_0019.png,Studio,Downtown Central,1,1,347,A 1-bedroom studio apartment. It has 1 bathroom and covers 347 sqft.
+prop_0020,data/images/prop_0020.png,Villa,Downtown Central,4,3,2098,A 4-bedrooms villa with a garden and large windows. It has 3 bathrooms and covers 2098 sqft.
+prop_0021,data/images/prop_0021.png,Bungalow,Maple Grove,4,3,1811,A 4-bedrooms bungalow with large windows. It has 3 bathrooms and covers 1811 sqft.
+prop_0022,data/images/prop_0022.png,Townhouse,Riverside Park,3,3,2064,A 3-bedrooms townhouse with a garden. It has 3 bathrooms and covers 2064 sqft.
+prop_0023,data/images/prop_0023.png,Apartment,Green Meadows,3,2,903,"A 3-bedrooms apartment with a balcony, a modern kitchen and large windows. It has 2 bathrooms and covers 903 sqft."
+prop_0024,data/images/prop_0024.png,Studio,Lakeside Heights,1,1,475,A 1-bedroom studio apartment with large windows. It has 1 bathroom and covers 475 sqft.
+prop_0025,data/images/prop_0025.png,Villa,Maple Grove,3,3,2094,A 3-bedrooms villa with large windows. It has 3 bathrooms and covers 2094 sqft.
+prop_0026,data/images/prop_0026.png,Bungalow,Downtown Central,3,3,1329,A 3-bedrooms bungalow with a garden and large windows. It has 3 bathrooms and covers 1329 sqft.
+prop_0027,data/images/prop_0027.png,Townhouse,Harborview,3,3,2815,A 3-bedrooms townhouse with a garage and a garden. It has 3 bathrooms and covers 2815 sqft.
+prop_0028,data/images/prop_0028.png,Apartment,Green Meadows,1,1,859,A 1-bedroom apartment with a modern kitchen and large windows. It has 1 bathroom and covers 859 sqft.
+prop_0029,data/images/prop_0029.png,Studio,Riverside Park,1,1,526,A 1-bedroom studio apartment with large windows. It has 1 bathroom and covers 526 sqft.
+prop_0030,data/images/prop_0030.png,Villa,Green Meadows,4,4,2737,"A 4-bedrooms villa with a swimming pool, a garage and a garden. It has 4 bathrooms and covers 2737 sqft."
+prop_0031,data/images/prop_0031.png,Bungalow,Oakwood Terrace,3,3,1941,A 3-bedrooms bungalow with a garage and a garden. It has 3 bathrooms and covers 1941 sqft.
+prop_0032,data/images/prop_0032.png,Townhouse,Downtown Central,3,2,2230,A 3-bedrooms townhouse with a garage and a garden. It has 2 bathrooms and covers 2230 sqft.
+prop_0033,data/images/prop_0033.png,Apartment,Harborview,1,1,919,A 1-bedroom apartment. It has 1 bathroom and covers 919 sqft.
+prop_0034,data/images/prop_0034.png,Studio,Green Meadows,1,1,371,A 1-bedroom studio apartment with large windows. It has 1 bathroom and covers 371 sqft.
+prop_0035,data/images/prop_0035.png,Villa,Harborview,3,3,2020,A 3-bedrooms villa with a garage and a garden. It has 3 bathrooms and covers 2020 sqft.
+prop_0036,data/images/prop_0036.png,Bungalow,Green Meadows,2,2,1263,A 2-bedrooms bungalow with a garage and large windows. It has 2 bathrooms and covers 1263 sqft.
+prop_0037,data/images/prop_0037.png,Townhouse,Downtown Central,4,4,1289,A 4-bedrooms townhouse with a garden. It has 4 bathrooms and covers 1289 sqft.
+prop_0038,data/images/prop_0038.png,Apartment,Harborview,1,1,918,A 1-bedroom apartment with a balcony and large windows. It has 1 bathroom and covers 918 sqft.
+prop_0039,data/images/prop_0039.png,Studio,Green Meadows,1,1,323,A 1-bedroom studio apartment. It has 1 bathroom and covers 323 sqft.
+prop_0040,data/images/prop_0040.png,Villa,Oakwood Terrace,3,2,1599,A 3-bedrooms villa with a swimming pool and a garden. It has 2 bathrooms and covers 1599 sqft.
+prop_0041,data/images/prop_0041.png,Bungalow,Sunset Hills,3,3,3055,A 3-bedrooms bungalow with large windows. It has 3 bathrooms and covers 3055 sqft.
+prop_0042,data/images/prop_0042.png,Townhouse,Harborview,3,2,1772,A 3-bedrooms townhouse with large windows. It has 2 bathrooms and covers 1772 sqft.
+prop_0043,data/images/prop_0043.png,Apartment,Lakeside Heights,3,2,640,A 3-bedrooms apartment with large windows. It has 2 bathrooms and covers 640 sqft.
+prop_0044,data/images/prop_0044.png,Studio,Riverside Park,1,1,361,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 361 sqft.
+prop_0045,data/images/prop_0045.png,Villa,Downtown Central,4,4,2527,A 4-bedrooms villa with a garage. It has 4 bathrooms and covers 2527 sqft.
+prop_0046,data/images/prop_0046.png,Bungalow,Oakwood Terrace,4,3,3066,A 4-bedrooms bungalow with a garage and large windows. It has 3 bathrooms and covers 3066 sqft.
+prop_0047,data/images/prop_0047.png,Townhouse,Downtown Central,3,2,3125,A 3-bedrooms townhouse with a garage and large windows. It has 2 bathrooms and covers 3125 sqft.
+prop_0048,data/images/prop_0048.png,Apartment,Harborview,2,1,1264,A 2-bedrooms apartment with a modern kitchen and large windows. It has 1 bathroom and covers 1264 sqft.
+prop_0049,data/images/prop_0049.png,Studio,Oakwood Terrace,1,1,344,A 1-bedroom studio apartment with a balcony and large windows. It has 1 bathroom and covers 344 sqft.
+prop_0050,data/images/prop_0050.png,Villa,Downtown Central,3,3,1531,"A 3-bedrooms villa with a swimming pool, a garage, a garden and large windows. It has 3 bathrooms and covers 1531 sqft."
+prop_0051,data/images/prop_0051.png,Bungalow,Green Meadows,2,1,1549,A 2-bedrooms bungalow with a garden. It has 1 bathroom and covers 1549 sqft.
+prop_0052,data/images/prop_0052.png,Townhouse,Harborview,4,3,2209,A 4-bedrooms townhouse with a garage and a garden. It has 3 bathrooms and covers 2209 sqft.
+prop_0053,data/images/prop_0053.png,Apartment,Lakeside Heights,3,3,751,A 3-bedrooms apartment with a balcony and a modern kitchen. It has 3 bathrooms and covers 751 sqft.
+prop_0054,data/images/prop_0054.png,Studio,Harborview,1,1,321,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 321 sqft.
+prop_0055,data/images/prop_0055.png,Villa,Riverside Park,3,2,2008,A 3-bedrooms villa. It has 2 bathrooms and covers 2008 sqft.
+prop_0056,data/images/prop_0056.png,Bungalow,Riverside Park,2,1,2358,A 2-bedrooms bungalow with a garage and a garden. It has 1 bathroom and covers 2358 sqft.
+prop_0057,data/images/prop_0057.png,Townhouse,Oakwood Terrace,3,2,3133,A 3-bedrooms townhouse with a garden and large windows. It has 2 bathrooms and covers 3133 sqft.
+prop_0058,data/images/prop_0058.png,Apartment,Sunset Hills,2,2,601,"A 2-bedrooms apartment with a balcony, a modern kitchen and large windows. It has 2 bathrooms and covers 601 sqft."
+prop_0059,data/images/prop_0059.png,Studio,Downtown Central,1,1,429,A 1-bedroom studio apartment with a balcony and large windows. It has 1 bathroom and covers 429 sqft.
+prop_0060,data/images/prop_0060.png,Villa,Harborview,2,1,1793,A 2-bedrooms villa with a swimming pool and a garden. It has 1 bathroom and covers 1793 sqft.
+prop_0061,data/images/prop_0061.png,Bungalow,Riverside Park,4,4,2897,A 4-bedrooms bungalow with a garden. It has 4 bathrooms and covers 2897 sqft.
+prop_0062,data/images/prop_0062.png,Townhouse,Lakeside Heights,2,2,2669,A 2-bedrooms townhouse with a garden. It has 2 bathrooms and covers 2669 sqft.
+prop_0063,data/images/prop_0063.png,Apartment,Green Meadows,3,2,1072,A 3-bedrooms apartment with a balcony. It has 2 bathrooms and covers 1072 sqft.
+prop_0064,data/images/prop_0064.png,Studio,Harborview,1,1,486,A 1-bedroom studio apartment. It has 1 bathroom and covers 486 sqft.
+prop_0065,data/images/prop_0065.png,Villa,Harborview,4,3,3193,A 4-bedrooms villa with a swimming pool and large windows. It has 3 bathrooms and covers 3193 sqft.
+prop_0066,data/images/prop_0066.png,Bungalow,Lakeside Heights,4,4,1535,A 4-bedrooms bungalow. It has 4 bathrooms and covers 1535 sqft.
+prop_0067,data/images/prop_0067.png,Townhouse,Maple Grove,3,2,3040,A 3-bedrooms townhouse with a garden. It has 2 bathrooms and covers 3040 sqft.
+prop_0068,data/images/prop_0068.png,Apartment,Riverside Park,2,2,1218,A 2-bedrooms apartment with a balcony. It has 2 bathrooms and covers 1218 sqft.
+prop_0069,data/images/prop_0069.png,Studio,Riverside Park,1,1,340,A 1-bedroom studio apartment with large windows. It has 1 bathroom and covers 340 sqft.
+prop_0070,data/images/prop_0070.png,Villa,Downtown Central,3,2,1741,"A 3-bedrooms villa with a swimming pool, a garage and large windows. It has 2 bathrooms and covers 1741 sqft."
+prop_0071,data/images/prop_0071.png,Bungalow,Sunset Hills,3,2,2075,A 3-bedrooms bungalow. It has 2 bathrooms and covers 2075 sqft.
+prop_0072,data/images/prop_0072.png,Townhouse,Sunset Hills,3,3,2158,A 3-bedrooms townhouse. It has 3 bathrooms and covers 2158 sqft.
+prop_0073,data/images/prop_0073.png,Apartment,Oakwood Terrace,2,2,650,A 2-bedrooms apartment with a balcony. It has 2 bathrooms and covers 650 sqft.
+prop_0074,data/images/prop_0074.png,Studio,Maple Grove,1,1,327,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 327 sqft.
+prop_0075,data/images/prop_0075.png,Villa,Downtown Central,2,2,3136,A 2-bedrooms villa with a garden and large windows. It has 2 bathrooms and covers 3136 sqft.
+prop_0076,data/images/prop_0076.png,Bungalow,Green Meadows,3,2,1981,A 3-bedrooms bungalow with a swimming pool and large windows. It has 2 bathrooms and covers 1981 sqft.
+prop_0077,data/images/prop_0077.png,Townhouse,Lakeside Heights,4,3,1247,A 4-bedrooms townhouse with a garden and large windows. It has 3 bathrooms and covers 1247 sqft.
+prop_0078,data/images/prop_0078.png,Apartment,Sunset Hills,2,2,759,A 2-bedrooms apartment with a balcony. It has 2 bathrooms and covers 759 sqft.
+prop_0079,data/images/prop_0079.png,Studio,Riverside Park,1,1,352,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 352 sqft."
+prop_0080,data/images/prop_0080.png,Villa,Oakwood Terrace,4,3,2411,A 4-bedrooms villa with a swimming pool and large windows. It has 3 bathrooms and covers 2411 sqft.
+prop_0081,data/images/prop_0081.png,Bungalow,Oakwood Terrace,4,4,3055,A 4-bedrooms bungalow with a swimming pool and a garden. It has 4 bathrooms and covers 3055 sqft.
+prop_0082,data/images/prop_0082.png,Townhouse,Maple Grove,2,1,1449,A 2-bedrooms townhouse. It has 1 bathroom and covers 1449 sqft.
+prop_0083,data/images/prop_0083.png,Apartment,Riverside Park,2,1,681,A 2-bedrooms apartment with a balcony and large windows. It has 1 bathroom and covers 681 sqft.
+prop_0084,data/images/prop_0084.png,Studio,Riverside Park,1,1,440,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 440 sqft.
+prop_0085,data/images/prop_0085.png,Villa,Sunset Hills,3,2,1638,"A 3-bedrooms villa with a swimming pool, a garage and large windows. It has 2 bathrooms and covers 1638 sqft."
+prop_0086,data/images/prop_0086.png,Bungalow,Maple Grove,4,4,2383,A 4-bedrooms bungalow with a swimming pool. It has 4 bathrooms and covers 2383 sqft.
+prop_0087,data/images/prop_0087.png,Townhouse,Sunset Hills,4,4,2282,A 4-bedrooms townhouse. It has 4 bathrooms and covers 2282 sqft.
+prop_0088,data/images/prop_0088.png,Apartment,Sunset Hills,2,2,684,"A 2-bedrooms apartment with a balcony, a modern kitchen and large windows. It has 2 bathrooms and covers 684 sqft."
+prop_0089,data/images/prop_0089.png,Studio,Lakeside Heights,1,1,436,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 436 sqft."
+prop_0090,data/images/prop_0090.png,Villa,Riverside Park,4,4,2421,"A 4-bedrooms villa with a swimming pool, a garage, a garden and large windows. It has 4 bathrooms and covers 2421 sqft."
+prop_0091,data/images/prop_0091.png,Bungalow,Green Meadows,3,2,1834,"A 3-bedrooms bungalow with a swimming pool, a garden and large windows. It has 2 bathrooms and covers 1834 sqft."
+prop_0092,data/images/prop_0092.png,Townhouse,Riverside Park,3,2,2331,A 3-bedrooms townhouse with a garden. It has 2 bathrooms and covers 2331 sqft.
+prop_0093,data/images/prop_0093.png,Apartment,Maple Grove,1,1,1219,A 1-bedroom apartment with a modern kitchen and large windows. It has 1 bathroom and covers 1219 sqft.
+prop_0094,data/images/prop_0094.png,Studio,Oakwood Terrace,1,1,541,A 1-bedroom studio apartment with a modern kitchen. It has 1 bathroom and covers 541 sqft.
+prop_0095,data/images/prop_0095.png,Villa,Downtown Central,4,3,2666,A 4-bedrooms villa with a garden and large windows. It has 3 bathrooms and covers 2666 sqft.
+prop_0096,data/images/prop_0096.png,Bungalow,Oakwood Terrace,4,4,1311,"A 4-bedrooms bungalow with a swimming pool, a garage, a garden and large windows. It has 4 bathrooms and covers 1311 sqft."
+prop_0097,data/images/prop_0097.png,Townhouse,Green Meadows,4,4,2661,A 4-bedrooms townhouse with large windows. It has 4 bathrooms and covers 2661 sqft.
+prop_0098,data/images/prop_0098.png,Apartment,Riverside Park,3,3,902,A 3-bedrooms apartment with a balcony and a modern kitchen. It has 3 bathrooms and covers 902 sqft.
+prop_0099,data/images/prop_0099.png,Studio,Harborview,1,1,355,A 1-bedroom studio apartment with a modern kitchen. It has 1 bathroom and covers 355 sqft.
+prop_0100,data/images/prop_0100.png,Villa,Riverside Park,4,4,2575,"A 4-bedrooms villa with a swimming pool, a garden and large windows. It has 4 bathrooms and covers 2575 sqft."
+prop_0101,data/images/prop_0101.png,Bungalow,Lakeside Heights,4,4,2250,A 4-bedrooms bungalow with a garden and large windows. It has 4 bathrooms and covers 2250 sqft.
+prop_0102,data/images/prop_0102.png,Townhouse,Harborview,2,1,2878,"A 2-bedrooms townhouse with a garage, a garden and large windows. It has 1 bathroom and covers 2878 sqft."
+prop_0103,data/images/prop_0103.png,Apartment,Oakwood Terrace,1,1,618,"A 1-bedroom apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 618 sqft."
+prop_0104,data/images/prop_0104.png,Studio,Lakeside Heights,1,1,390,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 390 sqft."
+prop_0105,data/images/prop_0105.png,Villa,Harborview,4,4,1588,"A 4-bedrooms villa with a swimming pool, a garage and large windows. It has 4 bathrooms and covers 1588 sqft."
+prop_0106,data/images/prop_0106.png,Bungalow,Maple Grove,3,2,2908,A 3-bedrooms bungalow with a swimming pool and a garden. It has 2 bathrooms and covers 2908 sqft.
+prop_0107,data/images/prop_0107.png,Townhouse,Harborview,3,2,2687,A 3-bedrooms townhouse. It has 2 bathrooms and covers 2687 sqft.
+prop_0108,data/images/prop_0108.png,Apartment,Downtown Central,2,1,1135,A 2-bedrooms apartment. It has 1 bathroom and covers 1135 sqft.
+prop_0109,data/images/prop_0109.png,Studio,Downtown Central,1,1,436,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 436 sqft.
+prop_0110,data/images/prop_0110.png,Villa,Harborview,2,1,1997,"A 2-bedrooms villa with a swimming pool, a garage and a garden. It has 1 bathroom and covers 1997 sqft."
+prop_0111,data/images/prop_0111.png,Bungalow,Harborview,2,1,1249,"A 2-bedrooms bungalow with a garage, a garden and large windows. It has 1 bathroom and covers 1249 sqft."
+prop_0112,data/images/prop_0112.png,Townhouse,Riverside Park,3,3,1756,A 3-bedrooms townhouse. It has 3 bathrooms and covers 1756 sqft.
+prop_0113,data/images/prop_0113.png,Apartment,Oakwood Terrace,3,2,955,A 3-bedrooms apartment. It has 2 bathrooms and covers 955 sqft.
+prop_0114,data/images/prop_0114.png,Studio,Sunset Hills,1,1,463,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 463 sqft.
+prop_0115,data/images/prop_0115.png,Villa,Harborview,4,3,2499,A 4-bedrooms villa with a swimming pool. It has 3 bathrooms and covers 2499 sqft.
+prop_0116,data/images/prop_0116.png,Bungalow,Riverside Park,3,2,3140,"A 3-bedrooms bungalow with a garage, a garden and large windows. It has 2 bathrooms and covers 3140 sqft."
+prop_0117,data/images/prop_0117.png,Townhouse,Oakwood Terrace,3,2,2950,A 3-bedrooms townhouse with a garage. It has 2 bathrooms and covers 2950 sqft.
+prop_0118,data/images/prop_0118.png,Apartment,Lakeside Heights,2,2,1102,A 2-bedrooms apartment. It has 2 bathrooms and covers 1102 sqft.
+prop_0119,data/images/prop_0119.png,Studio,Green Meadows,1,1,447,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 447 sqft."
+prop_0120,data/images/prop_0120.png,Villa,Riverside Park,4,3,2550,A 4-bedrooms villa. It has 3 bathrooms and covers 2550 sqft.
+prop_0121,data/images/prop_0121.png,Bungalow,Lakeside Heights,3,2,1297,A 3-bedrooms bungalow with a swimming pool and a garden. It has 2 bathrooms and covers 1297 sqft.
+prop_0122,data/images/prop_0122.png,Townhouse,Green Meadows,2,1,2554,A 2-bedrooms townhouse with large windows. It has 1 bathroom and covers 2554 sqft.
+prop_0123,data/images/prop_0123.png,Apartment,Oakwood Terrace,1,1,752,A 1-bedroom apartment with a modern kitchen and large windows. It has 1 bathroom and covers 752 sqft.
+prop_0124,data/images/prop_0124.png,Studio,Sunset Hills,1,1,483,A 1-bedroom studio apartment with a modern kitchen and large windows. It has 1 bathroom and covers 483 sqft.
+prop_0125,data/images/prop_0125.png,Villa,Riverside Park,3,3,2558,A 3-bedrooms villa with a garden. It has 3 bathrooms and covers 2558 sqft.
+prop_0126,data/images/prop_0126.png,Bungalow,Maple Grove,3,3,2750,A 3-bedrooms bungalow with a garden. It has 3 bathrooms and covers 2750 sqft.
+prop_0127,data/images/prop_0127.png,Townhouse,Sunset Hills,2,2,1320,"A 2-bedrooms townhouse with a garage, a garden and large windows. It has 2 bathrooms and covers 1320 sqft."
+prop_0128,data/images/prop_0128.png,Apartment,Downtown Central,3,3,620,A 3-bedrooms apartment with a balcony and large windows. It has 3 bathrooms and covers 620 sqft.
+prop_0129,data/images/prop_0129.png,Studio,Downtown Central,1,1,366,A 1-bedroom studio apartment with large windows. It has 1 bathroom and covers 366 sqft.
+prop_0130,data/images/prop_0130.png,Villa,Downtown Central,3,2,2281,A 3-bedrooms villa with a swimming pool and a garage. It has 2 bathrooms and covers 2281 sqft.
+prop_0131,data/images/prop_0131.png,Bungalow,Riverside Park,2,1,2259,A 2-bedrooms bungalow with a swimming pool and a garden. It has 1 bathroom and covers 2259 sqft.
+prop_0132,data/images/prop_0132.png,Townhouse,Lakeside Heights,2,2,1844,A 2-bedrooms townhouse with a garage and a garden. It has 2 bathrooms and covers 1844 sqft.
+prop_0133,data/images/prop_0133.png,Apartment,Oakwood Terrace,1,1,1223,A 1-bedroom apartment with a balcony and large windows. It has 1 bathroom and covers 1223 sqft.
+prop_0134,data/images/prop_0134.png,Studio,Downtown Central,1,1,455,A 1-bedroom studio apartment with a modern kitchen. It has 1 bathroom and covers 455 sqft.
+prop_0135,data/images/prop_0135.png,Villa,Downtown Central,4,3,1542,A 4-bedrooms villa with a garden. It has 3 bathrooms and covers 1542 sqft.
+prop_0136,data/images/prop_0136.png,Bungalow,Harborview,2,2,1479,"A 2-bedrooms bungalow with a swimming pool, a garage, a garden and large windows. It has 2 bathrooms and covers 1479 sqft."
+prop_0137,data/images/prop_0137.png,Townhouse,Downtown Central,4,4,3169,"A 4-bedrooms townhouse with a garage, a garden and large windows. It has 4 bathrooms and covers 3169 sqft."
+prop_0138,data/images/prop_0138.png,Apartment,Oakwood Terrace,2,2,1090,A 2-bedrooms apartment with a balcony and a modern kitchen. It has 2 bathrooms and covers 1090 sqft.
+prop_0139,data/images/prop_0139.png,Studio,Sunset Hills,1,1,333,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 333 sqft."
+prop_0140,data/images/prop_0140.png,Villa,Green Meadows,3,3,2925,A 3-bedrooms villa with a swimming pool and a garden. It has 3 bathrooms and covers 2925 sqft.
+prop_0141,data/images/prop_0141.png,Bungalow,Oakwood Terrace,3,3,2761,"A 3-bedrooms bungalow with a swimming pool, a garage, a garden and large windows. It has 3 bathrooms and covers 2761 sqft."
+prop_0142,data/images/prop_0142.png,Townhouse,Lakeside Heights,4,4,2566,A 4-bedrooms townhouse with a garden and large windows. It has 4 bathrooms and covers 2566 sqft.
+prop_0143,data/images/prop_0143.png,Apartment,Riverside Park,2,1,941,"A 2-bedrooms apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 941 sqft."
+prop_0144,data/images/prop_0144.png,Studio,Green Meadows,1,1,324,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 324 sqft."
+prop_0145,data/images/prop_0145.png,Villa,Sunset Hills,2,1,2612,A 2-bedrooms villa with a garden. It has 1 bathroom and covers 2612 sqft.
+prop_0146,data/images/prop_0146.png,Bungalow,Maple Grove,2,1,1761,A 2-bedrooms bungalow with a garden and large windows. It has 1 bathroom and covers 1761 sqft.
+prop_0147,data/images/prop_0147.png,Townhouse,Maple Grove,3,2,1696,A 3-bedrooms townhouse with a garden. It has 2 bathrooms and covers 1696 sqft.
+prop_0148,data/images/prop_0148.png,Apartment,Lakeside Heights,2,1,1174,A 2-bedrooms apartment with a modern kitchen. It has 1 bathroom and covers 1174 sqft.
+prop_0149,data/images/prop_0149.png,Studio,Sunset Hills,1,1,393,"A 1-bedroom studio apartment with a balcony, a modern kitchen and large windows. It has 1 bathroom and covers 393 sqft."

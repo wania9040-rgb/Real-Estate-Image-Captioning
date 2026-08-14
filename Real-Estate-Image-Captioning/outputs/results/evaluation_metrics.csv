@@ -1,0 +1,4 @@
+Metric,Score
+BLEU (avg sentence-level),0.2879
+BLEU (corpus-level),0.3587
+ROUGE-L (avg F1),0.5649

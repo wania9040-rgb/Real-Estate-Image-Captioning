@@ -1,0 +1,7 @@
+{
+  "max_len": 24,
+  "vocab_size": 151,
+  "feature_dim": 1280,
+  "cnn_input_size": 160,
+  "using_pretrained_weights": false
+}
